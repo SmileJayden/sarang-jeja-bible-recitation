@@ -10,6 +10,18 @@ export interface IVerse {
   group?: string;
 }
 
+export interface IMeditation {
+  md: string; // "MM-DD"
+  ko: string;
+  en: string;
+  ref: string;
+  verses: [string, string][];
+  core: string;
+  life: string;
+  questions: string[];
+  prayer: string;
+}
+
 export type PostDto = {
   title: string;
   contents: string;
