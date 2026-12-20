@@ -13,6 +13,4 @@ export enum LinkPath {
   VERSES_72_D = "/72-verses/disciple-qualification",
   VERSES_72_E = "/72-verses/be-like-christ",
   VERSES_72_F = "/72-verses/complete-character",
-  DAILY_MEDITATION = "/daily-meditation",
-  DAILY_MEDITATION_DATE = "/daily-meditation/[date]",
 }
