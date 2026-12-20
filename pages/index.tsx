@@ -76,13 +76,6 @@ const linkCards: LinkCard[] = [
       href: { pathname: LinkPath.VERSES_72 },
     },
   },
-  {
-    label: "🕊️ 오늘의 묵상",
-    description: "주님은 나의 최고봉으로 하루 말씀 묵상",
-    linkProps: {
-      href: { pathname: LinkPath.DAILY_MEDITATION },
-    },
-  },
 ];
 
 function Loading() {

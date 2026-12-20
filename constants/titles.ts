@@ -15,7 +15,6 @@ export enum PageTitle {
   VERSES_72_D = "D. 그리스도 제자의 자격",
   VERSES_72_E = "E. 그리스도를 닮아감",
   VERSES_72_F = "F. 온전한 인격",
-  DAILY_MEDITATION = "🕊️ 오늘의 묵상",
 }
 
 export enum PageSubTitle {
@@ -27,7 +26,6 @@ export enum PageSubTitle {
   GUEST_BOARD = "❤️ 사랑을 담아 하고싶은 말을 적어보아요 ❤️",
   XEE_VERSES = "XEE 말씀 구절 보기",
   VERSES_72 = "주제별 72구절 보기",
-  DAILY_MEDITATION = "주님은 나의 최고봉 · 개역개정",
 }
 
 export const titleByLinkPath = new Map<LinkPath, PageTitle>([
@@ -45,8 +43,6 @@ export const titleByLinkPath = new Map<LinkPath, PageTitle>([
   [LinkPath.VERSES_72_D, PageTitle.VERSES_72_D],
   [LinkPath.VERSES_72_E, PageTitle.VERSES_72_E],
   [LinkPath.VERSES_72_F, PageTitle.VERSES_72_F],
-  [LinkPath.DAILY_MEDITATION, PageTitle.DAILY_MEDITATION],
-  [LinkPath.DAILY_MEDITATION_DATE, PageTitle.DAILY_MEDITATION],
 ]);
 
 export const subTitleByLinkPath = new Map<LinkPath, PageSubTitle>([
@@ -58,6 +54,4 @@ export const subTitleByLinkPath = new Map<LinkPath, PageSubTitle>([
   [LinkPath.TEST_ALL, PageSubTitle.TEST_ALL],
   [LinkPath.XEE_VERSES, PageSubTitle.XEE_VERSES],
   [LinkPath.VERSES_72, PageSubTitle.VERSES_72],
-  [LinkPath.DAILY_MEDITATION, PageSubTitle.DAILY_MEDITATION],
-  [LinkPath.DAILY_MEDITATION_DATE, PageSubTitle.DAILY_MEDITATION],
 ]);
