@@ -63,3 +63,14 @@ export const formatUnixTimestampToString = (dateTime: number): string => {
 
 export const getChapterLabel = (book: string) =>
   book === "시편" ? "편" : "장";
+
+/** 한국 시간(Asia/Seoul) 기준 오늘 날짜를 "MM-DD" 형식으로 돌려준다. */
+export const getTodayMonthDay = (now: Date = new Date()): string => {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "Asia/Seoul",
+    month: "2-digit",
+    day: "2-digit",
+  }).formatToParts(now);
+  const get = (type: string) => parts.find((p) => p.type === type)?.value;
+  return `${get("month")}-${get("day")}`;
+};
