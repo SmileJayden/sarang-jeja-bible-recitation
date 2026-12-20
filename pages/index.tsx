@@ -21,13 +21,6 @@ type LinkCard = {
 
 const linkCards: LinkCard[] = [
   {
-    label: "🕊️ 오늘의 묵상",
-    description: "주님은 나의 최고봉으로 하루 말씀 묵상",
-    linkProps: {
-      href: { pathname: LinkPath.DAILY_MEDITATION },
-    },
-  },
-  {
     label: "📖 전체 말씀",
     description: "전체 말씀 보기",
     linkProps: {
@@ -81,6 +74,13 @@ const linkCards: LinkCard[] = [
     description: "주제별 72구절 보기",
     linkProps: {
       href: { pathname: LinkPath.VERSES_72 },
+    },
+  },
+  {
+    label: "🕊️ 오늘의 묵상",
+    description: "주님은 나의 최고봉으로 하루 말씀 묵상",
+    linkProps: {
+      href: { pathname: LinkPath.DAILY_MEDITATION },
     },
   },
 ];
