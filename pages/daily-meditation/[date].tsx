@@ -44,9 +44,11 @@ function Section({ title, children }: { title: string; children: string }) {
       <Text h4 style={{ marginBottom: "0.5rem", color: "#0070f3" }}>
         {title}
       </Text>
-      <Text p style={{ marginTop: 0, lineHeight: 1.8 }}>
-        {children}
-      </Text>
+      {children.split("\n\n").map((paragraph, i) => (
+        <Text p key={i} style={{ marginTop: 0, lineHeight: 1.8 }}>
+          {paragraph}
+        </Text>
+      ))}
       <Spacer y={1} />
     </>
   );
